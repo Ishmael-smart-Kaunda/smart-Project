@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="bookCamp.css">
+    <title>Book Camp</title>
+</head>
+<body>
+    <div class="container" id="container">
+
+        <header class="header" id="header">
+           
+            <div class="searchDiv">
+                <input type="search" class="search" id="search" placeholder="search">
+                <button class="searchBtn" id="searchBtn">Search</button>
+           </div>
+
+            <div class="logoDiv" id="logoDiv"> 
+                <img src="bookCampLogo.png">
+            </div>
+            
+        </header>
+   
+        <side class="user-info" id="user-infor">
+            <div class="profile-box" id="profile-box">
+                <img src="smart.jpg">
+                <h3 class="profile-name" id="profile-name">Ishmael Kaunda</h3>
+            </div>
+            <ul class="user-actions">
+                <li class="recent-activities" id="recent-activities">Recent Activities</button>
+                <li class="saved" id="saved">Saved</li>
+                <li class="alerts" id="alerts">Alerts</li>
+            </ul>
+
+            <button class="log-outBtn" id="log-outBtn"><img src="log-out.png">Log Out</button>
+        </side>
+
+        <!--a container for the user details (profile) to be displayed only when profile pic or name is clicked-->
+
+        <div class="user-details" id="user-details">
+            <button class="close-profileDetails" id="close-profileDeatails">×</button>
+
+            <div class="profile-box" id="profile-box">
+                <img src="smart.jpg">
+                <h3 class="profile-name" id="profile-name">Smart Kaunda</h3>
+            </div>
+
+            <div class="user-identity" >
+                
+                <label class="profile-email" id="profile-email">Email : </label>
+                <input type="text" class="user-email">
+                <label class="residence" id="residence">Home :</label>
+                <input type="text" class="user-reisidence">
+                <label class="user-phoneNo" id="user-phoneNo">Phone : </label>
+                <input type="text" class="user-phoneNo">
+            </div>
+            
+            
+        </div>
+
+        <main class="main-area" id="main-area">
+           
+
+            <h2 class="main-title">Your Knowledge, your power</h2>
+           
+            <section class="book-categories-section" id="book-categories ">
+                <h3 class="catogories-label">Categories</h3>
+
+                <div class="categoriesDiv">
+                    
+                    <div class="category" id="sciences">
+                        <h4>Science</h4>
+                        <img src="science.png" alt="sce">
+                    </div>
+
+                    <div class="category" id="techonology" >
+                        <h4>Technology</h4>
+                        <img src="tech.png" alt="sce">
+                    </div>
+
+                    <div class="category" id="history">
+                        <h4>History</h4>
+                        <img src="history.png" alt="sce">
+                    </div>
+
+                    <div class="category" id="psychology">
+                        <h4>Psychology</h4>
+                        <img src="psych.png" alt="sce">
+                    </div>
+
+                    <div class="category" id="sciences">
+                        <h4>Science</h4>
+                        <img src="science.png" alt="sce">
+                    </div>
+                    <div class="category" id="techonology" >
+                        <h4>Technology</h4>
+                        <img src="tech.png" alt="sce">
+                    </div>
+                    <div class="category" id="history">
+                        <h4>History</h4>
+                        <img src="history.png" alt="sce">
+                    </div>
+
+
+                   
+
+                </div>
+
+                <div class="category-swipe-arrows" id="next-category-arrows">
+                    <img src="back-arrow.png"> 
+                    <img src="next-arrow.png">
+                </div>
+
+            </section>
+
+            <section class="trending-books-section" id="trending-books">
+                <h3 class="trending-label">Trending</h3>
+
+                <div class="trendingBooksDiv">
+                    
+                        <div class="trending-book" id="trending-book"> 
+                            <img src="rich-dad.png" alt="sce"> 
+                           
+                        </div>
+                        <div class="trending-book" id="trending-book"> 
+                            <img src="48power.png" alt="sce">  
+                        </div>
+                        <div class="trending-book" id="trending-book"> 
+                            <img src="thinkfast.png" alt="sce">  
+                        </div>
+                        <div class="trending-book" id="trending-book"> 
+                            <img src="atomicHabits.png" alt="sce">  
+                        </div>
+                        <div class="trending-book" id="trending-book"> 
+                            <img src="rich-dad.png" alt="sce">  
+                        </div>
+                        <div class="trending-book" id="trending-book"> 
+                            <img src="48power.png" alt="sce">  
+                        </div>
+                        <div class="trending-book" id="trending-book"> 
+                            <img src="thinkfast.png" alt="sce">  
+                        </div>
+                        <div class="trending-book" id="trending-book"> 
+                            <img src="rich-dad.png" alt="sce">  
+                        </div>
+
+                </div>
+                <div class="trending-swipe-arrows" id="trending-books-arrows">
+                    <img src="back-arrow.png"> 
+                    <img src="next-arrow.png">
+                </div>
+
+            </section>
+        </main>
+
+        <side class="menu-area" id="menu-area">
+            <ul>
+                <li class="my-library" id="my-library"><img src="library.png"> My Library</li>
+                <li class="note-review" id="note-review"><img src="notes.png">Note Review</li>
+                <li class="discussion" id="discussion"><img src="groupChat.png">Discussions</li>
+                <li class="private-chat" id="private-chat"><img src="chat-icon.png">Private Chat</li>
+                <li class="new-records" id="new-records"><img src="notes.png">New Records</li>
+                <li class="favourites" id="favourites"><img src="favorite.png">Fovourites</li>
+            </ul>
+
+        </side>
+        <footer class="footer" id="footer">
+
+        </footer>
+    </div>
+</body>
+</html>
